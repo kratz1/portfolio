@@ -824,3 +824,30 @@
         .translation-banner.show {
             transform: translateX(-50%) translateY(0);
         }
+
+.skill-category-card.ai-category {
+    --ai-main: #7c3aed;
+    --ai-accent: #06b6d4;
+    border-top: 4px solid var(--ai-main);
+}
+
+.ai-category .category-icon {
+    background: linear-gradient(135deg, var(--ai-main), var(--ai-accent));
+}
+
+.ai-category h3,
+.ai-category h4 {
+    color: var(--ai-main);
+}
+
+.ai-category .skill-tag {
+    background: #f3e8ff;
+    color: #5b21b6;
+    border: 1px solid #d8b4fe;
+}
+
+.ai-category .skill-tag:hover {
+    background: linear-gradient(135deg, var(--ai-main), var(--ai-accent));
+    border-color: transparent;
+    color: #fff;
+}s
