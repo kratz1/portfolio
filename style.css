@@ -835,11 +835,6 @@
                 background: linear-gradient(135deg, var(--ai-main), var(--ai-accent));
             }
             
-            .ai-category h3,
-            .ai-category h4 {
-                color: var(--ai-main);
-            }
-            
             .ai-category .skill-tag {
                 background: #f3e8ff;
                 color: #5b21b6;
